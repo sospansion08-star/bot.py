@@ -9,7 +9,7 @@ from telegram.ext import (
     ContextTypes
 )
 
-TOKEN = "8759811593:AAGYDGyRxKUttDcVpJhYypcnJPB-ZU24_d0"
+TOKEN = "8759811593:AAFrn-7MAYo60nSnNngtVCLEp6yzvIlD_u8"
 
 # اتصال به دیتابیس
 
